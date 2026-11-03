@@ -1,61 +1,111 @@
 name,domain,city,website,careers_url,linkedin_url,known_stack,company_size,notes,last_verified
-AGENCE FRANCAISE D'INFORMATIQUE,software,EPAGNY METZ-TESSY,,,,,,Maintenance informatique,2026-09-21
-ALPHA-3I,software,ALBY-SUR-CHERAN,,https://www.alpha3i.com/recrutement-editeur-logiciel-industrie/,https://www.linkedin.com/company/alpha-3i/,,,ESN,2026-09-21
-ALTITUDE INFRASTRUCTURE THD,telecom,ANNECY,,,,,51-1000,Télécoms,2026-09-21
-ALTRAN TECHNOLOGIES,software,CHAVANOD,,,,,1000+,ESN,2026-09-21
-AXIONE,telecom,ANNECY,,https://www.axione.com/rejoignez-nous/postuler/,https://www.linkedin.com/company/axione/,,1000+,Télécoms,2026-09-21
-BLUEFINCH-ESBD FRANCE,software,ANNECY,,,https://www.linkedin.com/company/esbd/,,,ESN,2026-09-21
-BOUYGUES TELECOM,telecom,ANNECY,,https://joining.bouygues.com/global/fr/bytel-jobs,https://www.linkedin.com/company/bouygues-telecom/,,1000+,Télécoms,2026-09-21
-CALLIOPE BUSINESS SOLUTIONS,software,CHAVANOD,,,,,51-1000,ESN,2026-09-21
-CANOPY,software,LE GRAND-BORNAND,,,,,1-10,Hébergement et traitement de données,2026-09-21
-CEGI-SANTE,software,ANNECY,,,,,,Maintenance informatique,2026-09-21
-CEO-VISION,software,ARCHAMPS,,,,,,Éditeur de logiciels,2026-09-21
-CIXI,industrial|software,Poisy,https://www.cixi.life,,,,,Systèmes de mobilité électrique,2026-09-25
-CLIC ON LINE,software,SAINT-JEAN-D'AULPS,,,https://www.linkedin.com/company/clic-on-line./,,1-10,ESN,2026-09-21
-COMPILATIO,software,CHAVANOD,,,https://www.linkedin.com/company/compilatio/,,11-50,ESN,2026-09-21
-COMPTOIR DES SIGNAUX,telecom,GROISY,,,https://www.linkedin.com/company/comptoir-des-signaux/,,1-10,Télécoms,2026-09-21
-CORUS,software,ANNECY,,,https://www.linkedin.com/company/corus-editique/,,,Hébergement et traitement de données,2026-09-21
-COVAGE INFRA,telecom,ANNECY,,https://www.covage.com/travailler-chez-covage/,https://www.linkedin.com/company/covage/,,51-1000,Télécoms,2026-09-21
-CREDIT AGRICOLE TECHNOLOGIES ET SERVICES,software,ANNECY,,https://carrieres.creditagricoletechnologiesservices.com/jobs,https://www.linkedin.com/company/credit-agricole-technologies-et-services/,,,Hébergement et traitement de données,2026-09-21
-CREDIT AGRICOLE-GROUP INFRASTRUCTURE PLATFORM,software,ANNECY,,https://groupecreditagricole.jobs/fr/nos-marques/credit-agricole-group-infrastructure-platform/nos-metiers/,https://www.linkedin.com/company/credit-agricole-group-infrastructure-platform/,,,Services informatiques,2026-09-21
-D.A.R.Y.L.,software,ANNECY,,,,,11-50,Éditeur de logiciels,2026-09-21
+Abicom,it-services,Thonon-les-Bains,https://www.abicom.fr/,https://www.abicom.fr/recrutement/,,,,Infogérance et infrastructures informatiques ; groupe OCI,2026-11-03
+AddWorking,software|saas,Annecy,https://www.addworking.com/,,https://www.linkedin.com/company/addworking/,,11-50,Plateforme de gestion et de conformité des sous-traitants,2026-11-03
+ADTP,industrial,Annecy,https://www.adtp.com/,https://www.adtp.com/offres-emploi,,,51-1000,Sous-traitance industrielle et services ; DSI et applications métiers,2026-11-03
+AFI,software,Epagny Metz-Tessy,https://www.afi-sa.net/,,,,,Éditeur de logiciels pour les collectivités et les bibliothèques,2026-11-03
+Agilium,software|saas,Annecy,https://www.agilium.com/,,,,,Plateforme de management de la qualité ; groupe Alma,2026-11-03
+Algomind,it-services|ai,Annecy,https://algomind.ai/about,,,,,Conseil en IA et développement de logiciels métiers,2026-11-03
+AllSoftware,it-services,Annecy,https://www.allsoftware.fr/,,https://www.linkedin.com/company/allsoftware/,,1-10,Développement et maintenance de logiciels et applications mobiles,2026-11-03
+Alp'Infor,it-services,Scionzier,https://www.alpinfor.com/,,,,1-10,Infogérance et intégration de logiciels de gestion,2026-11-03
+Alp-Software,software,Thonon-les-Bains,https://alp-software.com/index.aspx,https://alp-software.com/contact_recrutement.aspx,,,,Édition de logiciels et développement sur mesure,2026-11-03
+Alpaweb,agency,Chavanod,https://www.alpaweb.com/,,,,,Développement web sur mesure et sites e-commerce,2026-11-03
+Alpes DEIS,industrial,Marignier,https://www.alpes-deis.fr/,https://www.alpes-deis.fr/recrutements,,,,Bureau d’études en électronique et développement logiciel,2026-11-03
+ALPHA-3I,software,Alby-sur-Chéran,https://www.alpha3i.com/,https://logiciel-suivi-activite.alpha3i.com/recrutement-editeur-logiciel-industrie/,https://www.linkedin.com/company/alpha-3i/,,,Éditeur et intégrateur de logiciels MES et de gestion des temps,2026-11-03
+Alpilogic,software|healthtech,Douvaine,https://alpilogic.fr/,,,,,Éditeur de logiciels médicaux Spelogic et Rufus,2026-11-03
+Alteca,it-services,Annecy,https://www.alteca.fr/agences/annecy/,https://www.alteca.fr/offres/,,Java|Spring Boot|Python|JavaScript|Angular,,ESN ; développement applicatif et valorisation des données,2026-11-03
+Altimax,agency,Chavanod,https://www.altimax.com/,,https://www.linkedin.com/company/altimax-sas/,,11-50,Développement web et plateformes e-commerce ; groupe Datasolution,2026-11-03
+ALTITUDE INFRASTRUCTURE THD,telecom,Annecy,https://www.altitudeinfra.fr/,,,,51-1000,Déploiement et exploitation de réseaux de fibre optique,2026-11-03
+Annemasse Agglo,public-sector,Annemasse,https://www.annemasse-agglo.fr/,,,,,DSI ; infrastructures et support aux utilisateurs,2026-11-03
+Apex Timing,software,Annecy,https://www.apex-timing.com/,,,,,Logiciels de gestion et de chronométrage pour les centres de loisirs et kartings,2026-11-03
+ARCAD Software,software,Chavanod,https://www.arcadsoftware.fr/,https://www.arcadsoftware.fr/a-propos/carriere/,https://www.linkedin.com/company/arcad-software/,,,Éditeur de solutions DevOps et de modernisation applicative,2026-11-03
+AXIONE,telecom,Annecy,https://www.axione.com/,https://www.axione.com/rejoignez-nous/postuler/,https://www.linkedin.com/company/axione/,,1000+,Construction et exploitation de réseaux et services numériques,2026-11-03
+BASSETTI Cluses,software,Cluses,https://www.bassetti-group.com/,,https://www.linkedin.com/company/zylia-tech-performance-logiciel-production-qualite/,,,Logiciels MES et qualité ; anciennement Zylia Tech,2026-11-03
+BLUEFINCH-ESBD FRANCE,it-services,Annecy,https://bluefinch-esbd.com/,,https://www.linkedin.com/company/esbd/,,11-50,Intégration et sécurisation des transferts de données,2026-11-03
+Boondooa,agency,Annecy,https://www.boondooa.com/,https://www.boondooa.com/recrutement,https://www.linkedin.com/company/boondooa-cr%C3%A9ations/,,11-50,Développement de sites web et d’applications mobiles,2026-11-03
+BOUYGUES TELECOM,telecom,Annecy,https://www.bouyguestelecom.fr/,https://joining.bouygues.com/global/fr/bytel-jobs,https://www.linkedin.com/company/bouygues-telecom/,,1000+,Télécoms,2026-11-03
+Brandeploy,software|saas,Annecy,https://www.brandeploy.io/fr/a-propos-de-nous,,,,,Automatisation créative et gestion de contenu marketing par IA,2026-11-03
+CALLIOPE BUSINESS SOLUTIONS,it-services,Chavanod,https://www.groupe-calliope.com/,,,,51-1000,Intégrateur ERP et CRM ; groupe TVH Consulting,2026-11-03
+CANOPY,it-services,Le Grand-Bornand,https://mycanopy.fr/,,,,1-10,Conseil en monétique et innovation,2026-11-03
+Capgemini Engineering,it-services,Chavanod,https://www.capgemini.com/fr-fr/,,,,1000+,Conseil en ingénierie et développement logiciel ; anciennement Altran,2026-11-03
+CEGI-SANTE,software|healthtech,Annecy,https://www.cegi.fr/,https://www.cegi.fr/offres-demplois/,,,,Éditeur de logiciels de gestion pour les établissements de santé,2026-11-03
+CEO-VISION,software|saas,Archamps,https://www.ceo-vision.com/fr,,,,,Éditeur de GoFAST : GED et plateforme collaborative,2026-11-03
+CIXI,industrial,Poisy,https://www.cixi.life,https://careers.cixi.life/,https://www.linkedin.com/company/cixilife/,,51-1000,Mobilité active et systèmes embarqués pour véhicules électriques,2026-11-03
+CLIC ON LINE,it-services,Saint-Jean-d'Aulps,https://www.cliconline.net/,,https://www.linkedin.com/company/clic-on-line./,,1-10,Installation et maintenance informatique pour les commerces et hôtels,2026-11-03
+Codarive,software,Annecy,https://codarive.com/,,,,,Éditeur de logiciels de notes de frais et de suivi des visites terrain,2026-11-03
+COMPILATIO,software|edtech,Chavanod,https://www.compilatio.net/,,https://www.linkedin.com/company/compilatio/,,11-50,Détection du plagiat et des contenus générés par IA,2026-11-03
+COMPTOIR DES SIGNAUX,telecom,Groisy,https://www.comptoirdessignaux.com/,,https://www.linkedin.com/company/comptoir-des-signaux/,,1-10,Conseil et ingénierie en aménagement numérique des territoires,2026-11-03
+CORUS,it-services,Annecy,https://www.corus.fr/,,https://www.linkedin.com/company/corus-editique/,,,Éditique et dématérialisation des documents sortants,2026-11-03
+COVAGE INFRA,telecom,Annecy,https://www.covage.com/,https://www.covage.com/travailler-chez-covage/,https://www.linkedin.com/company/covage/,,51-1000,Opérateur de connectivité et de fibre optique pour les entreprises,2026-11-03
+CREDIT AGRICOLE TECHNOLOGIES ET SERVICES,it-services,Annecy,https://carrieres.creditagricoletechnologiesservices.com/,https://carrieres.creditagricoletechnologiesservices.com/jobs,https://www.linkedin.com/company/credit-agricole-technologies-et-services/,,,Conception et exploitation du SI des Caisses régionales du Crédit Agricole,2026-11-03
+CREDIT AGRICOLE-GROUP INFRASTRUCTURE PLATFORM,it-services,Annecy,https://www.ca-groupinfrastructureplatform.fr/,https://groupecreditagricole.jobs/fr/nos-marques/credit-agricole-group-infrastructure-platform/nos-metiers/,https://www.linkedin.com/company/credit-agricole-group-infrastructure-platform/,,1000+,Production informatique et infrastructures du groupe Crédit Agricole,2026-11-03
+D.A.R.Y.L.,software,Annecy,,,,,11-50,Éditeur de logiciels,2026-11-03
 Dassault Aviation,industrial,Argonay,https://www.dassault-aviation.com,,,,,R&D aéronautique et logiciels,2026-09-25
-DATAVENIR,software,FILLINGES,,,https://www.linkedin.com/company/datavenir/,,,ESN,2026-09-21
-DIGIGROUP MEDIA,software,JUVIGNY,,,,,,Éditeur de logiciels,2026-09-21
-E.P.S. (EXPERTISE POTEAUX SECURITE),telecom,CHAVANOD,,,,,11-50,Télécoms,2026-09-21
-EURO CIBLE CONCEPT,software,VILLE-LA-GRAND,,,,,1-10,Hébergement et traitement de données,2026-09-21
-EYE2SCAN SOLUTIONS,software,EPAGNY METZ-TESSY,,,https://www.linkedin.com/company/eye2scan-solutions/,,1-10,Développement logiciel,2026-09-21
-FIDUCIAL INFORMATIQUE,software,ANNECY,,https://jobs.fiducial.fr/nos-metiers/informatique-web,https://www.linkedin.com/company/fiducial/,,51-1000,ESN,2026-09-21
-Fournier,industrial,Thônes,https://www.fournier-habitat.com,,,,,Équipe informatique industrielle,2026-09-25
-FREE PRO,software,ANNECY,,https://www.freepro.com/carrieres/,https://www.linkedin.com/company/freepro/,,51-1000,ESN,2026-09-21
-FROGGYPIX,software,ANNECY,,,https://www.linkedin.com/company/froggypix/,,1-10,Développement logiciel,2026-09-21
-GROUPE ALTHAYS,software,ANNECY,,https://groupe-althays.com/rejoignez-nous/,https://www.linkedin.com/company/groupe-althays/,,,ESN,2026-09-21
-IN EXTENSO SOCIAL DAUPHINE SAVOIE,software,MARNAZ,,,,,1-10,Hébergement et traitement de données,2026-09-21
-JALIX,software,VILLE-LA-GRAND,,,https://www.linkedin.com/company/jalix/,,,ESN,2026-09-21
-LA CHARRETTE,software,LA ROCHE-SUR-FORON,,,,,1-10,Hébergement et traitement de données,2026-09-21
-LE SPHINX DEVELOPPEMENT,software,CHAVANOD,,https://www.lesphinx-developpement.fr/les-carrieres/,https://www.linkedin.com/company/le-sphinx-d-veloppement/,,,Éditeur de logiciels,2026-09-21
-LEXAGRI,software,ARCHAMPS,,,https://www.linkedin.com/company/lexagri-international/,,,Infogérance,2026-09-21
-LOCAL.FR,software,Fillière,,https://recrutement.local.fr/,https://www.linkedin.com/company/local.fr/,,51-1000,Développement logiciel,2026-09-21
-Maped,industrial,Argonay,https://www.maped.com,,,,,R&D produits et systèmes numériques,2026-09-25
-MINALEA,software,ANNECY,,,https://www.linkedin.com/company/minalea/,,,Hébergement et traitement de données,2026-09-21
-Nicomatic,industrial,Bons-en-Chablais,https://www.nicomatic.com,,,,,Connectique et systèmes embarqués,2026-09-25
-NTN Europe,industrial,Annecy,https://www.ntn-snr.com,,,,,R&D mécatronique et logiciels,2026-09-25
-OPEN BEE FRANCE,software,EPAGNY METZ-TESSY,,,,,,ESN,2026-09-21
-OPTIMUS,software,ANNECY,,,,,,Hébergement et traitement de données,2026-09-21
-ORANGE,telecom,ANNECY,,https://orange.jobs/fr/fr/europe/france,https://www.linkedin.com/company/orange/,,1000+,Télécoms,2026-09-21
-PEXYS,software,THYEZ,,https://www.pexys.com/recrutement/,https://www.linkedin.com/company/pexys/,,1-10,ESN,2026-09-21
-Pfeiffer Vacuum,industrial,Annecy,https://www.pfeiffer-vacuum.com,,,,,Technologies du vide et automatisation,2026-09-25
-PRISMO,software,ANNECY,,,https://www.linkedin.com/company/prismo.io/,,,Développement logiciel,2026-09-21
-QUADRA,software,CHAVANOD,,,,,,Éditeur de logiciels,2026-09-21
-SAGE,software,CHAVANOD,,https://www.sage.com/fr-fr/societe/carrieres/,,,,Éditeur de logiciels,2026-09-21
-Salomon,industrial,Annecy,https://www.salomon.com,,,,,R&D produits et numérique,2026-09-25
-SBS SOFTWARE,software,ANNECY,,https://sbs-software.com/fr/rejoignez-nous/,,,,Éditeur de logiciels,2026-09-21
-SOLUNE,software,FILLINGES,,https://solune.com/qui-sommes-nous/recrutement/,https://www.linkedin.com/company/solune-informatique/,,11-50,Éditeur de logiciels,2026-09-21
-Somfy,industrial,Cluses,https://www.somfy-group.com,,,,,Objets connectés et logiciels embarqués,2026-09-25
-SOPRA HR SOFTWARE,software,ANNECY,,https://www.soprahr.com/nous-connaitre/carrieres,https://www.linkedin.com/company/soprahr/,,51-1000,Éditeur de logiciels,2026-09-21
-SOPRA STERIA GROUP,software,ANNECY,,https://careers.soprasteria.fr/,https://www.linkedin.com/company/soprasteria/,Java,1000+,ESN,2026-09-21
-SULLY GROUP,software,ANNECY,,https://www.sully-group.com/en/careers,https://www.linkedin.com/company/sully-group/,,51-1000,Développement logiciel,2026-09-21
-SYNERGIE 73 INFORMATIQUE,software,CHAVANOD,,,,,,Éditeur de logiciels,2026-09-21
-SYSOCO,telecom,ANNECY,,,https://www.linkedin.com/company/sysoco/,,51-1000,Télécoms,2026-09-21
-Ubisoft Annecy,gaming,Annecy,https://www.ubisoft.com/fr-fr/company/careers/locations/annecy,,,,,Studio de jeux vidéo,2026-09-25
-VISIATIV CPQ,software,CHAVANOD,,https://jobs.visiativ.com/jobs,,,11-50,ESN,2026-09-21
+Datalp,it-services|cybersecurity,Thonon-les-Bains,https://www.datalp.com/,,,,,Infrastructures informatiques et cybersécurité ; R&D en IA,2026-11-03
+Datalumni,software|saas,Annecy,https://datalumni.com/,,,,,Plateforme de gestion de communautés et de réseaux alumni,2026-11-03
+DATAVENIR,it-services,Fillinges,https://www.datavenir.com/logiciels/,https://www.datavenir.com/logiciels/CF-Recrutement.php,https://www.linkedin.com/company/datavenir/,,,Conseil et distribution de licences logicielles,2026-11-03
+Département de la Haute-Savoie,public-sector,Annecy,https://hautesavoie.fr/,https://recrutement.hautesavoie.fr/,,,,Systèmes d’information et infrastructures numériques départementales,2026-11-03
+Digitizme,software,Juvigny,https://digitizme.io/,,,,,Solutions logicielles et équipements connectés pour les points de vente,2026-11-03
+E-commit,it-services,Archamps,https://www.e-commit.fr/,,https://www.linkedin.com/company/e-commit/,,,Développement d’applications web et sécurité applicative,2026-11-03
+E.P.S. (EXPERTISE POTEAUX SECURITE),telecom,Chavanod,,,,,11-50,Expertise et maintenance des poteaux de réseaux télécoms,2026-11-03
+EONA,software,Annecy,https://www.eona.com/,,,,,Solutions IPTV et multimédia pour l’hôtellerie et la santé,2026-11-03
+EURO CIBLE CONCEPT,it-services,Ville-la-Grand,,,,,1-10,Hébergement informatique et traitement de données,2026-11-03
+EYE2SCAN SOLUTIONS,software|data,Epagny Metz-Tessy,https://eye2scan.com/,,https://www.linkedin.com/company/eye2scan-solutions/,,1-10,Analyse de données et automatisation des contrôles internes,2026-11-03
+FIDUCIAL INFORMATIQUE,software,Annecy,https://www.fiducial.fr/fr/Nos-metiers/L-informatique,https://jobs.fiducial.fr/nos-metiers/informatique-web,https://www.linkedin.com/company/fiducial/,,51-1000,Éditeur et intégrateur de logiciels métiers,2026-11-03
+Fournier,industrial,Thônes,https://www.fournier-habitat.com,https://jobs.fourniergroupe.com/offres-d-emploi,,,,Fabrication de meubles ; DSI et applications métiers,2026-11-03
+FREE PRO,telecom|it-services,Annecy,https://www.freepro.com/,https://www.freepro.com/carrieres/,https://www.linkedin.com/company/freepro/,,51-1000,Télécoms et services cloud pour les entreprises,2026-11-03
+FROGGYPIX,software,Annecy,https://www.froggypix.com/,,https://www.linkedin.com/company/froggypix/,,1-10,Plateforme de visualisation et configuration de produits en 3D,2026-11-03
+Genesii,agency,Poisy,https://genesii.fr/,,,,,Développement de logiciels métiers et d’applications web ; R&D en IA,2026-11-03
+Ginkoia,software,Passy,https://commerce.orisha.com/fr/ginkoia/,https://careers.orisha.com/,https://www.linkedin.com/company/orisha-ginkoia/,,,Logiciels de gestion des magasins de sport ; Orisha Commerce,2026-11-03
+Grand Annecy,public-sector,Annecy,https://www.grandannecy.fr/,,,,,Direction des systèmes d’information et du numérique,2026-11-03
+GROUPE ALTHAYS,it-services,Annecy,https://groupe-althays.com/,https://groupe-althays.com/rejoignez-nous/,https://www.linkedin.com/company/groupe-althays/,,,Intégration ERP et accompagnement de la transformation numérique,2026-11-03
+IN EXTENSO SOCIAL DAUPHINE SAVOIE,data,Marnaz,https://www.inextenso-social.fr/,,,,1-10,Traitement des données de paie et services autour de la plateforme Inexpaie,2026-11-03
+Infhotik by Hotelios,software,Annecy,https://infhotik.com/,,https://www.linkedin.com/company/infhotik/,,,Éditeur de logiciels de gestion hôtelière et de restauration,2026-11-03
+JALIX,it-services,Ville-la-Grand,https://jalix.fr/,,https://www.linkedin.com/company/jalix/,,,Conseil SI et infogérance ; cybersécurité et infrastructures cloud,2026-11-03
+Koesio AURA,it-services,Annecy,https://koesio.com/agence/annecy-koesio-aura/,https://team.koesio.com/,,,,ESN : infogérance et cybersécurité,2026-11-03
+Kyanop,it-services,Annemasse,https://kyanop.fr/agence-dannemasse/,,,,,Infogérance et sécurisation des infrastructures informatiques,2026-11-03
+Kyanop,it-services,Thonon-les-Bains,https://kyanop.fr/agence-de-thonon-les-bains/,,,,,Infogérance et sécurisation des infrastructures informatiques,2026-11-03
+LA CHARRETTE,transport|software,La Roche-sur-Foron,https://lacharrette.org/,,,,1-10,Plateforme de mutualisation des livraisons en circuits courts,2026-11-03
+LE SPHINX DEVELOPPEMENT,software|data,Chavanod,https://www.lesphinx-developpement.fr/,https://www.lesphinx-developpement.fr/les-carrieres/,https://www.linkedin.com/company/le-sphinx-d-veloppement/,,,Éditeur de logiciels d’enquêtes et d’analyse de données,2026-11-03
+LEXAGRI,agtech|data,Archamps,https://www.lexagri.com/,,https://www.linkedin.com/company/lexagri-international/,,,Données réglementaires et référentiels sur les intrants agricoles,2026-11-03
+LOCAL.FR,agency,Fillière,https://www.local.fr/,https://recrutement.local.fr/,https://www.linkedin.com/company/local.fr/,,51-1000,Création de sites web et communication digitale pour les TPE et PME,2026-11-03
+Loopika,software|saas,Annecy,https://www.loopika.com/,https://www.loopika.com/recrutement,,,,Éditeur de logiciels de gestion et applications sur mesure,2026-11-03
+Madbox,gaming,Annecy,https://www.madbox.io/,https://careers.madbox.io/locations/madbox-annecy,,,,Studio de développement de jeux mobiles,2026-11-03
+Maped,industrial,Argonay,https://www.maped.com,https://corporate.maped.com/nos-offres-demploi/,,,,Fabrication de fournitures scolaires ; DSI et applications métiers,2026-11-03
+METEORA,it-services,Rumilly,https://www.meteora.io/,,,,,Développement d’applications web et mobiles sur mesure,2026-11-03
+MINALEA,software|insurance,Annecy,https://www.minalea.com/,,https://www.linkedin.com/company/minalea/,,,Solutions IA de comparaison et d'aide à la vente en assurance,2026-11-03
+Mountain Men,it-services,Annecy,https://www.mountainmen.fr/,,,,,Cloud et infogérance des infrastructures informatiques,2026-11-03
+Nicomatic,industrial,Bons-en-Chablais,https://www.nicomatic.com,https://www.nicomatic.com/fr/entreprise/carrieres,,,,Connectique ; équipes informatiques et développement de solutions IA,2026-11-03
+NTN Europe,industrial,Annecy,https://www.ntn-snr.com,https://jobs.ntn-snr.com/,,,,Roulements et mécanique de précision ; DSI et infrastructures informatiques,2026-11-03
+Obilog,it-services,Annecy,https://www.obilog.fr/,,,,,Intégrateur de logiciels ERP et GPAO ; groupe Kardol,2026-11-03
+OPEN BEE FRANCE,software|saas,Epagny Metz-Tessy,https://www.openbee.com/,https://www.openbee.com/nous-rejoindre/,,,,Éditeur de GED et de solutions de dématérialisation documentaire,2026-11-03
+OPTIMUS,software,Annecy,,,,,,Programmation informatique et hébergement de données,2026-11-03
+ORANGE,telecom,Annecy,https://www.orange.com/,https://orange.jobs/fr/fr/europe/france,https://www.linkedin.com/company/orange/,,1000+,Réseaux télécoms et services numériques,2026-11-03
+OSMOZ-IT,software|data,Valleiry,https://osmoz-it.com/,,,,,Suivi des diffusions TV et VOD ; analyse des métadonnées audiovisuelles,2026-11-03
+Oxania,software|ai,Bonneville,https://oxania.io/,,,,,Analyse vidéo par IA pour la détection des vols en magasin,2026-11-03
+PEXYS,it-services,Thyez,https://www.pexys.com/,https://www.pexys.com/recrutement/,https://www.linkedin.com/company/pexys/,,11-50,Infogérance et hébergement cloud ; téléphonie IP,2026-11-03
+Pfeiffer Vacuum+Fab Solutions,industrial,Annecy,https://www.pfeiffervacuum.com/fr/fr/,https://www.pfeiffervacuum.com/fr/fr/company/career/,https://www.linkedin.com/company/pfeiffer-vacuum/,,,Technologies du vide ; logiciels embarqués et informatique industrielle,2026-11-03
+POMA Mont Blanc,industrial,Passy,https://www.poma.net/,https://www.poma.net/le-groupe-poma/carriere-travailler-chez-poma/,,,51-1000,Transport par câble ; logiciels d’automatisme et de supervision,2026-11-03
+PRISMO,software|saas,Annecy,https://www.prismo.io/,,https://www.linkedin.com/company/prismo.io/,,,Logiciel RH de gestion des compétences et des parcours professionnels,2026-11-03
+ProTechnologies,software,Annecy,https://www.protechnologies.fr/,https://www.protechnologies.fr/protechnologies-recrute,,,,Éditeur de logiciels pour les centres de contrôle technique automobile,2026-11-03
+Qim info,it-services,Annecy,https://www.qiminfo.ch/agence/annecy/,https://www.qiminfo.ch/rejoignez-nous/,,,,ESN ; centre de développement et services informatiques,2026-11-03
+QUASAR Solutions,software,Annecy,https://www.quasar-solutions.fr/,https://www.quasar-solutions.fr/recrutements/,,,,Éditeur de logiciels MES et de contrôle qualité industriel,2026-11-03
+SAGE,software,Chavanod,https://www.sage.com/fr-fr/,https://www.sage.com/fr-fr/societe/carrieres/,,,,Éditeur de logiciels de comptabilité et de gestion pour les entreprises,2026-11-03
+Salomon,industrial,Annecy,https://www.salomon.com,https://careers.smartrecruiters.com/Salomon,https://www.linkedin.com/company/salomon/,,,Équipements sportifs ; équipes IT et plateformes numériques,2026-11-03
+SBS SOFTWARE,software|banking,Annecy,https://sbs-software.com/,https://sbs-software.com/fr/rejoignez-nous/,,,,Éditeur de logiciels bancaires et de financement,2026-11-03
+SKEZI,software|healthtech,Annecy,https://skezi.eu/,https://www.welcometothejungle.com/fr/companies/skezi/jobs,,JavaScript|TypeScript|React|Kubernetes,11-50,Collecte et structuration de données de santé pour la recherche clinique,2026-11-03
+SOLUNE,software,Fillinges,https://solune.com/,https://solune.com/qui-sommes-nous/recrutement/,https://www.linkedin.com/company/solune-informatique/,,11-50,Éditeur et intégrateur de logiciels ERP et GPAO pour les PME industrielles,2026-11-03
+Solution Logique,it-services,Annecy,https://solution-logique.fr/,,,,,Intégration de logiciels de gestion et développement sur mesure,2026-11-03
+Somfy,industrial,Cluses,https://www.somfy-group.com,https://www.somfy-group.com/fr-fr/carrieres,,,,Automatisation de l’habitat ; logiciels embarqués et applications connectées,2026-11-03
+SOPRA HR SOFTWARE,software,Annecy,https://www.soprahr.com/,https://www.soprahr.com/nous-connaitre/carrieres,https://www.linkedin.com/company/soprahr/,,51-1000,Éditeur de solutions de paie et de gestion des ressources humaines,2026-11-03
+SOPRA STERIA GROUP,it-services,Annecy,https://www.soprasteria.fr/,https://careers.soprasteria.fr/,https://www.linkedin.com/company/soprasteria/,Java|Angular,1000+,ESN ; développement et maintenance de SI industriels et bancaires,2026-11-03
+Stäubli,industrial|robotics,Faverges-Seythenex,https://www.staubli.com/fr/fr/,https://www.staubli.com/global/fr/carriere/liste-des-postes.html,,Java,,Robotique industrielle ; développement logiciel et systèmes d’information,2026-11-03
+SULLY GROUP,it-services,Annecy,https://www.sully-group.com/,https://www.sully-group.com/en/careers,https://www.linkedin.com/company/sully-group/,,51-1000,ESN ; applications métiers et infogérance,2026-11-03
+Syane,public-sector,Poisy,https://syane.fr/,https://syane.fr/nos-offres-demploi/,,,,Établissement public des énergies et de l’aménagement numérique,2026-11-03
+SYNERGIE 73 INFORMATIQUE,software,Chavanod,https://synergie73.com/,,,,11-50,Éditeur de SKILOU pour la location et la vente en magasins de sport,2026-11-03
+SYSOCO,telecom,Annecy,https://www.sysoco.fr/,,https://www.linkedin.com/company/sysoco/,,51-1000,Intégration de réseaux radio professionnels ; marque Axians,2026-11-03
+Tentacule Mauve,gaming,Annecy,https://www.tentacule-mauve.com/,,,,,Studio indépendant de jeux vidéo ; RPG tactique Soverain,2026-11-03
+Ubisoft Annecy,gaming,Annecy,https://www.ubisoft.com/fr-fr/studio/annecy,https://www.ubisoft.com/fr-fr/company/careers/locations/annecy,,,,Studio de jeux vidéo et développement d’outils de production,2026-11-03
+Ulys Soft,software,Chavanod,https://www.dotelec.com/,,https://www.linkedin.com/company/ulyssoft-editeur-logiciels-gestion-documentaire-courrier/,,,Éditeur de Dotelec : gestion du courrier et des actes administratifs,2026-11-03
+Ville de Thonon-les-Bains,public-sector,Thonon-les-Bains,https://www.ville-thonon.fr/,,,,,DSI ; support informatique et transition numérique,2026-11-03
+VISIATIV CPQ,software,Chavanod,https://www.visiativ.com/,https://jobs.visiativ.com/jobs,,,11-50,Éditeur de solutions de configuration et chiffrage commercial CPQ,2026-11-03
+Webmecanik,software|saas,Argonay,https://www.webmecanik.com/,https://www.webmecanik.com/recrutement/,https://www.linkedin.com/company/webmecanik/,,11-50,Éditeur de logiciels CRM et de marketing automation,2026-11-03
