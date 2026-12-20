@@ -1,8 +1,10 @@
 name,domain,city,website,careers_url,linkedin_url,known_stack,company_size,notes,last_verified
 2CRSi,industrial|software,Strasbourg,https://2crsi.com,https://2crsi.com/fr/jobs,https://www.linkedin.com/company/2crsi/,,,Serveurs haute performance et infrastructure,2026-09-24
 Actency,software,Strasbourg,https://www.actency.fr,https://www.actency.fr/decouvrez-nos-offres-demploi-en-france-et-linternational,https://www.linkedin.com/company/actency/,Drupal|React|GCP,,Développement web à forte expertise,2026-09-24
+Adeliom,agency,Strasbourg,https://adeliom.com/,https://adeliom.com/jobs/,https://www.linkedin.com/company/adeliom/,,,Conception et développement d’applications métier,2026-12-20
 Agipi,fintech|banking,Schiltigheim,,,,,51-1000,DSI assurance,2026-09-23
 ALE International,telecom|software,Illkirch-Graffenstaden,https://www.al-enterprise.com,https://jobs.al-enterprise.com,https://www.linkedin.com/company/alcatel-lucent-enterprise/,,,R&D télécom et logiciels,2026-09-24
+Alsacréations,agency,Strasbourg,https://www.alsacreations.fr/,,https://www.linkedin.com/company/alsacreations/,,,Développement web et accessibilité numérique,2026-12-20
 Alteca,software,Schiltigheim,https://www.alteca.fr/,https://www.alteca.fr/offres/,https://www.linkedin.com/company/alteca/,,,ESN,2026-09-24
 ARTE GEIE,software,Strasbourg,https://www.arte.tv/sites/corporate/fr/,,,,,Plateforme vidéo et équipes numériques,2026-09-25
 Atos,software|cybersecurity,Schiltigheim,https://atos.net/fr,https://atos.net/fr/carrieres,https://www.linkedin.com/company/atos/,,,ESN et services numériques,2026-09-24
@@ -11,6 +13,7 @@ Bürkert France,industrial|software,Triembach-au-Val,https://www.burkert.fr,http
 Caisse d'Épargne Grand Est Europe,banking|software,Strasbourg,https://www.caisse-epargne.fr/grand-est-europe/,https://www.caisse-epargne.fr/grand-est-europe/recrutement/,https://www.linkedin.com/company/caisse-d-epargne-grand-est-europe/,,,Équipe informatique locale,2026-09-24
 CALDUCEE,healthtech|saas,Oberhausbergen,https://www.calducee.fr,,,,,Logiciel de gestion médicale,2026-09-24
 Capgemini,software,Schiltigheim,https://www.capgemini.com/fr-fr/,https://www.capgemini.com/fr-fr/carrieres/,https://www.linkedin.com/company/capgemini/,,,ESN,2026-09-24
+Capinfo,it-services,Hœrdt,https://www.capinfo.fr/,https://www.capinfo.fr/nous-rejoindre/,,,,Infogérance et intégration de logiciels de gestion,2026-12-20
 CGI,software,Illkirch-Graffenstaden,https://www.cgi.com/france,https://www.cgi.com/france/fr-fr/carrieres,https://www.linkedin.com/company/cgi/,,,ESN,2026-09-24
 Chargemap,energy|software,Strasbourg,https://chargemap.com,https://www.welcometothejungle.com/fr/companies/chargemap/jobs,https://www.linkedin.com/company/chargemap/,,,Plateforme de recharge électrique,2026-09-24
 CITECH,software,Strasbourg,https://www.citech.fr/,https://jobs.smartrecruiters.com/CITECH,https://www.linkedin.com/company/citech-pro,,,ESN,2026-09-24
@@ -32,6 +35,7 @@ IDEMoov,software,Entzheim,https://www.idemoov.fr,,https://www.linkedin.com/compa
 Inetum,software,Schiltigheim,https://www.inetum.com/fr,https://www.inetum.com/fr/carrieres,https://www.linkedin.com/company/inetum/,,,ESN,2026-09-24
 Ippon Technologies,software,Strasbourg,https://fr.ippon.tech,https://fr.ippon.tech/ippon/recrutement-tech/,https://www.linkedin.com/company/ippon-technologies/,,,ESN cloud et data,2026-09-24
 IRCAD France,healthtech|software,Strasbourg,https://www.ircad.fr,,https://www.linkedin.com/company/ircad/,,,Innovation chirurgicale et simulation,2026-09-24
+KUHN,industrial,Saverne,https://www.kuhn.fr/,https://jobs.kuhn.com/,,,,R&D et simulation numérique de machines agricoles,2026-12-20
 Leanspace,saas|software,Schiltigheim,https://leanspace.io,https://leanspace.io/careers,https://www.linkedin.com/company/leanspace/,,,Logiciels pour opérations spatiales,2026-09-24
 Lilly France,healthtech|industrial,Fegersheim,https://www.lilly.com/fr-fr,,,,,Production numérique pharmaceutique,2026-09-25
 Lohr Industrie,industrial,Duppigheim,https://www.lohr.fr,,,,,R&D mobilité et logiciels embarqués,2026-09-25
@@ -48,6 +52,7 @@ Parlement européen (IT),public-sector,Strasbourg,https://www.europarl.europa.eu
 Pixacare,ai|healthtech|software,Strasbourg,https://www.pixacare.com,https://pixacare.welcomekit.co/,https://www.linkedin.com/company/pixacare/,.NET|Azure|Angular|React Native,11-50,Logiciel médical et IA,2026-09-24
 Plus Que Pro,saas|software,Schiltigheim,https://www.plus-que-pro.fr,https://www.welcometothejungle.com/fr/companies/plus-que-pro/jobs,https://fr.linkedin.com/company/plus-que-pro,,,Plateforme SaaS,2026-09-24
 Safran Landing Systems,industrial|software,Molsheim,https://www.safran-group.com,https://www.safran-group.com/jobs,https://www.linkedin.com/company/safran/,C#,,Systèmes industriels et informatique,2026-09-24
+Scalingo,software,Strasbourg,https://scalingo.com/fr,https://scalingo.com/fr/jobs,https://www.linkedin.com/company/scalingo/,,,Plateforme cloud de déploiement d’applications et de bases de données,2026-12-20
 SEW-USOCOME,industrial|software,Haguenau,https://www.usocome.com,https://www.usocome.com/emploi-carriere,https://www.linkedin.com/company/sew-usocome/,,,Automatisation et systèmes industriels,2026-09-24
 SFEIR Est,software,Schiltigheim,https://www.sfeir.com,https://www.sfeir.com/fr/recrutement/,https://www.linkedin.com/company/sfeir/,,51-1000,Conseil cloud et data,2026-09-24
 Socomec,energy|industrial,Benfeld,https://www.socomec.fr/,https://www.socomec.fr/fr/socomec/carrieres/pourquoi-rejoindre-socomec,https://www.linkedin.com/company/socomec/,,1000+,Équipements électriques ; effectif groupe.,2026-09-21
